@@ -1,0 +1,6 @@
+{
+  "name": "NXE Signal Bot",
+  "description": "Pure price-action AI trading signal bot powered by live NXE QX market candles with zero indicators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
